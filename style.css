@@ -1,0 +1,209 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #0d0f14;
+    color: #fff;
+}
+
+
+/* HEADER */
+.header {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    animation: fadeDown 1s ease-out;
+}
+
+.logo {
+    width: 55px;
+    transition: 0.4s ease;
+}
+.logo:hover {
+  transform: scale(1.15) rotate(6deg);
+}
+
+/* HEADER LINKS */
+.header-links a {
+    margin-right: 25px;
+    color: #ccc;
+    text-decoration: none;
+    transition: .3s;
+}
+.header-links a:hover {
+    color: #00bfff;
+    text-shadow: 0px 0px 10px #00bfff;
+}
+
+.btn {
+    background: linear-gradient(45deg, #00bfff, #0077ff);
+    padding: 8px 20px;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+.btn:hover {
+    box-shadow: 0 0 18px #00bfff;
+    transform: translateY(-3px);
+}
+
+
+/* LANDING PAGE */
+.landing-page {
+    padding: 80px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.landing-page-section h2 {
+    font-size: 38px;
+    color: #00bfff;
+    margin-bottom: 10px;
+    animation: fadeDown 1s ease-in-out;
+}
+
+.landing-page-section h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: fadeDown 1.3s ease-in-out;
+}
+
+.landing-page-section p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #ccc;
+    animation: fadeDown 1.5s ease-in-out;
+}
+
+.landing-page-Search input {
+    padding: 12px 20px;
+    width: 270px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    margin-right: 10px;
+}
+
+/* FLOATING IMAGE */
+.landing-page img {
+    width: 440px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px #00bfff55;
+    animation: floating 3s infinite ease-in-out;
+}
+
+
+/* TRENDING SECTION */
+.trending-container {
+    padding: 60px;
+}
+
+.trending-container span {
+    color: #00bfff;
+    letter-spacing: 3px;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.trending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* CARDS WRAPPER */
+.trending-cards {
+    margin-top: 40px;
+    display: flex;
+    gap: 25px;
+}
+
+/* GAME CARD */
+.card {
+    width: 250px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .4s;
+    backdrop-filter: blur(5px);
+    box-shadow: 0px 0px 15px #00000055;
+    transform-style: preserve-3d;
+    box-shadow: 0 0 40px #00bfff55;
+}
+
+/* 3D Hover Effect */
+.card:hover {
+    transform: translateY(-10px) rotateY(8deg);
+    box-shadow: 0 0 25px #00bfff99;
+}
+
+/* Thumbnail Image */
+.thumb {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* CARD INFO */
+.card-info {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-name p {
+    color: #00bfff;
+    font-size: 14px;
+}
+
+.card-name h3 {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.img1 {
+    width: 40px;
+    transition: .3s;
+}
+.img1:hover {
+    transform: scale(1.2);
+}
+
+
+/* 🔥 ANIMATIONS 🔥 */
+
+/* Fade Down */
+@keyframes fadeDown {
+    0% { 
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    100% { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating */
+@keyframes floating {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
